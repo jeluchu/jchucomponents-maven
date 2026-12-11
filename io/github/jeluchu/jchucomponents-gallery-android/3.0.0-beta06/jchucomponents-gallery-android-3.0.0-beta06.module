@@ -1,0 +1,200 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../jchucomponents-gallery/3.0.0-beta06/jchucomponents-gallery-3.0.0-beta06.module",
+    "group": "io.github.jeluchu",
+    "module": "jchucomponents-gallery",
+    "version": "3.0.0-beta06",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.8.2"
+    }
+  },
+  "variants": [
+    {
+      "name": "androidApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.compose.runtime",
+          "module": "runtime",
+          "version": {
+            "requires": "1.12.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.ui",
+          "module": "ui",
+          "version": {
+            "requires": "1.12.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "jchucomponents-gallery.aar",
+          "url": "jchucomponents-gallery-android-3.0.0-beta06.aar",
+          "size": 155680,
+          "sha512": "efe5c60fb5b92ad2daa43d82784baff97b92841ca7ffef394b37b63846509377810e6173350d1d2194f36f41040f9155a00753273cdbba384f61a703f591e2d3",
+          "sha256": "496ef8a24f93f6fb8f6b6c47e9c7c77aebd085f191fcd16cbad13c7f2b50419b",
+          "sha1": "c649634b66d21ec213fafb9d5fc0f40b7a580b0e",
+          "md5": "2557b2f6695d8957819700b1858a924b"
+        }
+      ]
+    },
+    {
+      "name": "androidRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.compose.runtime",
+          "module": "runtime",
+          "version": {
+            "requires": "1.12.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.ui",
+          "module": "ui",
+          "version": {
+            "requires": "1.12.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        },
+        {
+          "group": "androidx.core",
+          "module": "core-ktx",
+          "version": {
+            "requires": "1.19.1"
+          }
+        },
+        {
+          "group": "androidx.activity",
+          "module": "activity-compose",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "io.github.jeluchu",
+          "module": "jchucomponents-ui",
+          "version": {
+            "requires": "3.0.0-beta06"
+          }
+        },
+        {
+          "group": "io.github.jeluchu",
+          "module": "jchucomponents-media",
+          "version": {
+            "requires": "3.0.0-beta06"
+          }
+        },
+        {
+          "group": "io.github.jeluchu",
+          "module": "jchucomponents-network",
+          "version": {
+            "requires": "3.0.0-beta06"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.foundation",
+          "module": "foundation",
+          "version": {
+            "requires": "1.12.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.material",
+          "module": "material-icons-extended",
+          "version": {
+            "requires": "1.7.3"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.components",
+          "module": "components-resources",
+          "version": {
+            "requires": "1.12.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.material3",
+          "module": "material3",
+          "version": {
+            "requires": "1.13.0-rc01"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "jchucomponents-gallery.aar",
+          "url": "jchucomponents-gallery-android-3.0.0-beta06.aar",
+          "size": 155680,
+          "sha512": "efe5c60fb5b92ad2daa43d82784baff97b92841ca7ffef394b37b63846509377810e6173350d1d2194f36f41040f9155a00753273cdbba384f61a703f591e2d3",
+          "sha256": "496ef8a24f93f6fb8f6b6c47e9c7c77aebd085f191fcd16cbad13c7f2b50419b",
+          "sha1": "c649634b66d21ec213fafb9d5fc0f40b7a580b0e",
+          "md5": "2557b2f6695d8957819700b1858a924b"
+        }
+      ]
+    },
+    {
+      "name": "androidSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "files": [
+        {
+          "name": "jchucomponents-gallery-android-3.0.0-beta06-sources.jar",
+          "url": "jchucomponents-gallery-android-3.0.0-beta06-sources.jar",
+          "size": 21750,
+          "sha512": "4dd06e14717a686196dbd30499fb0b5672acdda307ca11a6e59f06de4e6a34c500e0fccfb84da873ad6e9a7b6c3c1f1f888b38a655e9b718c835e5c0752793d9",
+          "sha256": "6c27b9aaa11a0d79d9b9c843e7c58a2d4411fa0e671944963ba8d9e04f6f6a96",
+          "sha1": "cbbe75dd56bf0ffe1d29ad40ce1e416bb3aa6053",
+          "md5": "ef4938b7478514a553c048b02bd976e2"
+        }
+      ]
+    }
+  ]
+}

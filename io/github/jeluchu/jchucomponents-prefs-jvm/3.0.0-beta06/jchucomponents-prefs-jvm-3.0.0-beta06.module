@@ -1,0 +1,137 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../jchucomponents-prefs/3.0.0-beta06/jchucomponents-prefs-3.0.0-beta06.module",
+    "group": "io.github.jeluchu",
+    "module": "jchucomponents-prefs",
+    "version": "3.0.0-beta06",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.8.2"
+    }
+  },
+  "variants": [
+    {
+      "name": "jvmApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "io.github.jeluchu",
+          "module": "jchucomponents-config",
+          "version": {
+            "requires": "3.0.0-beta06"
+          }
+        },
+        {
+          "group": "androidx.datastore",
+          "module": "datastore-preferences",
+          "version": {
+            "requires": "1.3.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "jchucomponents-prefs-jvm-3.0.0-beta06.jar",
+          "url": "jchucomponents-prefs-jvm-3.0.0-beta06.jar",
+          "size": 133702,
+          "sha512": "3f8d9da56579751bfd1cc0424d912f3839a51f15875c083aa0deb4df79c33a09ea0bfbe7c5502a316a5224bfcc3e8085578f5a692a50475d5b20e87a3f818801",
+          "sha256": "059bb24c0fda04c7a1b4aeab23d17b7ff087c96c2524f9eee08bfcc986d06454",
+          "sha1": "68d2b94b85a1b8743f1d2df7945cf36c6ab68097",
+          "md5": "3631c606a56b5ba20c247d0fc15ec417"
+        }
+      ]
+    },
+    {
+      "name": "jvmRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "io.github.jeluchu",
+          "module": "jchucomponents-config",
+          "version": {
+            "requires": "3.0.0-beta06"
+          }
+        },
+        {
+          "group": "androidx.datastore",
+          "module": "datastore-preferences",
+          "version": {
+            "requires": "1.3.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "jchucomponents-prefs-jvm-3.0.0-beta06.jar",
+          "url": "jchucomponents-prefs-jvm-3.0.0-beta06.jar",
+          "size": 133702,
+          "sha512": "3f8d9da56579751bfd1cc0424d912f3839a51f15875c083aa0deb4df79c33a09ea0bfbe7c5502a316a5224bfcc3e8085578f5a692a50475d5b20e87a3f818801",
+          "sha256": "059bb24c0fda04c7a1b4aeab23d17b7ff087c96c2524f9eee08bfcc986d06454",
+          "sha1": "68d2b94b85a1b8743f1d2df7945cf36c6ab68097",
+          "md5": "3631c606a56b5ba20c247d0fc15ec417"
+        }
+      ]
+    },
+    {
+      "name": "jvmSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "files": [
+        {
+          "name": "jchucomponents-prefs-jvm-3.0.0-beta06-sources.jar",
+          "url": "jchucomponents-prefs-jvm-3.0.0-beta06-sources.jar",
+          "size": 11765,
+          "sha512": "d741c799e90749d9fe510c78714b578572aab3be084ef210f1b7179a9b2e1993c185ddd24f6cb567cc72f7fbedc059896b793e0736b7b0e4acd22c359ac14b25",
+          "sha256": "73e25b5a10a949cc2d552287b904a20e4d66ea59d8fed5cdb9a07a6748d14ba6",
+          "sha1": "bf28af7ca9317c64aebca96d5281dfc44205dbb0",
+          "md5": "41ebdf0e0dc263cad34c0529e5025912"
+        }
+      ]
+    }
+  ]
+}

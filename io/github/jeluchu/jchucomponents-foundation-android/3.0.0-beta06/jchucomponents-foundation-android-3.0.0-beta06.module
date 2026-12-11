@@ -1,0 +1,144 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../jchucomponents-foundation/3.0.0-beta06/jchucomponents-foundation-3.0.0-beta06.module",
+    "group": "io.github.jeluchu",
+    "module": "jchucomponents-foundation",
+    "version": "3.0.0-beta06",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.8.2"
+    }
+  },
+  "variants": [
+    {
+      "name": "androidApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-datetime",
+          "version": {
+            "requires": "0.8.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-json",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "jchucomponents-foundation.aar",
+          "url": "jchucomponents-foundation-android-3.0.0-beta06.aar",
+          "size": 89098,
+          "sha512": "125f30d442453c53ea5cb506413c5a2e37d80a8d0e8ea4848c6e7b40feb77db46ecc82a9a8088457c2b862fe4cc3b02d135661bf63078e2fe2d77c02d968ddaf",
+          "sha256": "17e7b148aea99d2525234d629605c6b0cdfc1a20dc7a3cc8a6e6241fbb3b4084",
+          "sha1": "3832d7a4f79d00777880ef04082fe9a6c8537ca9",
+          "md5": "c7bfb1dd803ad4c60dbdab768f1c8673"
+        }
+      ]
+    },
+    {
+      "name": "androidRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-datetime",
+          "version": {
+            "requires": "0.8.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-json",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "jchucomponents-foundation.aar",
+          "url": "jchucomponents-foundation-android-3.0.0-beta06.aar",
+          "size": 89098,
+          "sha512": "125f30d442453c53ea5cb506413c5a2e37d80a8d0e8ea4848c6e7b40feb77db46ecc82a9a8088457c2b862fe4cc3b02d135661bf63078e2fe2d77c02d968ddaf",
+          "sha256": "17e7b148aea99d2525234d629605c6b0cdfc1a20dc7a3cc8a6e6241fbb3b4084",
+          "sha1": "3832d7a4f79d00777880ef04082fe9a6c8537ca9",
+          "md5": "c7bfb1dd803ad4c60dbdab768f1c8673"
+        }
+      ]
+    },
+    {
+      "name": "androidSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "files": [
+        {
+          "name": "jchucomponents-foundation-android-3.0.0-beta06-sources.jar",
+          "url": "jchucomponents-foundation-android-3.0.0-beta06-sources.jar",
+          "size": 33038,
+          "sha512": "784e170dc5fcde0a5ec488f95599d550281237c4b1d27f0fa34b20a1cdd2b757505dcbb52aee975a898dfc2aeb6c110d7c22a4165f8d2d5bbf88e2e5ca0a6b74",
+          "sha256": "74cc11cfdd678a97ee7ccbe8bd8c6fb8dd5ddd82a54ebe182a78821d59590b2a",
+          "sha1": "8049bcf03acb8d0496925fb85943a6b599047015",
+          "md5": "33a6b9177e269ceee286bc2efeea2d10"
+        }
+      ]
+    }
+  ]
+}

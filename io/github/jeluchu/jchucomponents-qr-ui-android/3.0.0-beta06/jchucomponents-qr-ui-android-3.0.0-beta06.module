@@ -1,0 +1,179 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../jchucomponents-qr-ui/3.0.0-beta06/jchucomponents-qr-ui-3.0.0-beta06.module",
+    "group": "io.github.jeluchu",
+    "module": "jchucomponents-qr-ui",
+    "version": "3.0.0-beta06",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.8.2"
+    }
+  },
+  "variants": [
+    {
+      "name": "androidApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.compose.runtime",
+          "module": "runtime",
+          "version": {
+            "requires": "1.12.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.ui",
+          "module": "ui",
+          "version": {
+            "requires": "1.12.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "jchucomponents-qr-ui.aar",
+          "url": "jchucomponents-qr-ui-android-3.0.0-beta06.aar",
+          "size": 79840,
+          "sha512": "ec53becdcd1603a039b52062cac1fe7bd0c482742c0a8265bbbac089948769d7511f39f175aef27bdedbc0c9766065d18a47049644657f203b59c02a368e1b2a",
+          "sha256": "b7b300fc41b14251d00bb622daed37e397002cfd98a8f67d6f927c2ebf8fa016",
+          "sha1": "d69be971831380bc0606c311cadc1a29294deee0",
+          "md5": "12fab4b9762a8ea762e8ad913f2c1cb7"
+        }
+      ]
+    },
+    {
+      "name": "androidRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.compose.runtime",
+          "module": "runtime",
+          "version": {
+            "requires": "1.12.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.ui",
+          "module": "ui",
+          "version": {
+            "requires": "1.12.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        },
+        {
+          "group": "androidx.core",
+          "module": "core-ktx",
+          "version": {
+            "requires": "1.19.1"
+          }
+        },
+        {
+          "group": "io.github.jeluchu",
+          "module": "jchucomponents-qr",
+          "version": {
+            "requires": "3.0.0-beta06"
+          }
+        },
+        {
+          "group": "io.github.jeluchu",
+          "module": "jchucomponents-ui",
+          "version": {
+            "requires": "3.0.0-beta06"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.foundation",
+          "module": "foundation",
+          "version": {
+            "requires": "1.12.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.components",
+          "module": "components-resources",
+          "version": {
+            "requires": "1.12.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.material3",
+          "module": "material3",
+          "version": {
+            "requires": "1.13.0-rc01"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "jchucomponents-qr-ui.aar",
+          "url": "jchucomponents-qr-ui-android-3.0.0-beta06.aar",
+          "size": 79840,
+          "sha512": "ec53becdcd1603a039b52062cac1fe7bd0c482742c0a8265bbbac089948769d7511f39f175aef27bdedbc0c9766065d18a47049644657f203b59c02a368e1b2a",
+          "sha256": "b7b300fc41b14251d00bb622daed37e397002cfd98a8f67d6f927c2ebf8fa016",
+          "sha1": "d69be971831380bc0606c311cadc1a29294deee0",
+          "md5": "12fab4b9762a8ea762e8ad913f2c1cb7"
+        }
+      ]
+    },
+    {
+      "name": "androidSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "files": [
+        {
+          "name": "jchucomponents-qr-ui-android-3.0.0-beta06-sources.jar",
+          "url": "jchucomponents-qr-ui-android-3.0.0-beta06-sources.jar",
+          "size": 14952,
+          "sha512": "e8cce2697fa56dada3e23be9dedc6140319a25ee1b6c460c136a0960ed5aa0ad9468f093eab78d6f2c3caf69cc2799ecadc9acd72373862d21d43a0af5f74c72",
+          "sha256": "b011aaa8a1c71084f2b67ac2d61654b36634d9e0097f66f1be891664a94dbffe",
+          "sha1": "45d949c8d199b6572369af8b2615910f1b6b4755",
+          "md5": "16ccb90c7751bc15818bc6248bd7ade8"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,144 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../jchucomponents-foundation/3.0.0-beta06/jchucomponents-foundation-3.0.0-beta06.module",
+    "group": "io.github.jeluchu",
+    "module": "jchucomponents-foundation",
+    "version": "3.0.0-beta06",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.8.2"
+    }
+  },
+  "variants": [
+    {
+      "name": "wasmJsApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.platform.type": "wasm",
+        "org.jetbrains.kotlin.wasm.target": "js"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-datetime",
+          "version": {
+            "requires": "0.8.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-json",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "jchucomponents-foundation-wasm-js-3.0.0-beta06.klib",
+          "url": "jchucomponents-foundation-wasm-js-3.0.0-beta06.klib",
+          "size": 116553,
+          "sha512": "13acf5d9f92ce897920f7eef7cdd8c0c56c2b2a135bb97a8453b5c5a8989731352d8f412eeccc470659dab0aac933bc41baf6ec3627cd2036aa794c50bd1f8e5",
+          "sha256": "2374299b2f99da511978fc371b4f68a0accb843650c6c5196696190fd5943094",
+          "sha1": "c616806e9ca7ada1fcd6b6fbc821b2fa4ba9143b",
+          "md5": "a90547329a0bb5b4e9172bc6f8ace3ca"
+        }
+      ]
+    },
+    {
+      "name": "wasmJsRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.platform.type": "wasm",
+        "org.jetbrains.kotlin.wasm.target": "js"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-datetime",
+          "version": {
+            "requires": "0.8.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-json",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "jchucomponents-foundation-wasm-js-3.0.0-beta06.klib",
+          "url": "jchucomponents-foundation-wasm-js-3.0.0-beta06.klib",
+          "size": 116553,
+          "sha512": "13acf5d9f92ce897920f7eef7cdd8c0c56c2b2a135bb97a8453b5c5a8989731352d8f412eeccc470659dab0aac933bc41baf6ec3627cd2036aa794c50bd1f8e5",
+          "sha256": "2374299b2f99da511978fc371b4f68a0accb843650c6c5196696190fd5943094",
+          "sha1": "c616806e9ca7ada1fcd6b6fbc821b2fa4ba9143b",
+          "md5": "a90547329a0bb5b4e9172bc6f8ace3ca"
+        }
+      ]
+    },
+    {
+      "name": "wasmJsSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.platform.type": "wasm",
+        "org.jetbrains.kotlin.wasm.target": "js"
+      },
+      "files": [
+        {
+          "name": "jchucomponents-foundation-wasm-js-3.0.0-beta06-sources.jar",
+          "url": "jchucomponents-foundation-wasm-js-3.0.0-beta06-sources.jar",
+          "size": 33800,
+          "sha512": "0c539e29e3df59117f7759a65e09a0f8bd73a79b61f109755aff70113133a4907f364ddfe8089ee26c6905f6caa59e24f449ede887d1e492c84c9ab389ab32f3",
+          "sha256": "ac5b5a461d5b741552b8127daaaeb8644404ecd984a61dd668e1dd62e93cb344",
+          "sha1": "9151ee2224e6a2d610d7042d0a2838ed82823732",
+          "md5": "3bbc53042943a5c4410844c07740613e"
+        }
+      ]
+    }
+  ]
+}
