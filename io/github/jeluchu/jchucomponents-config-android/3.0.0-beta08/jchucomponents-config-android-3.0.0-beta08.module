@@ -1,0 +1,130 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../jchucomponents-config/3.0.0-beta08/jchucomponents-config-3.0.0-beta08.module",
+    "group": "io.github.jeluchu",
+    "module": "jchucomponents-config",
+    "version": "3.0.0-beta08",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.8.2"
+    }
+  },
+  "variants": [
+    {
+      "name": "androidApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "io.insert-koin",
+          "module": "koin-android",
+          "version": {
+            "requires": "4.2.2"
+          }
+        },
+        {
+          "group": "io.insert-koin",
+          "module": "koin-core",
+          "version": {
+            "requires": "4.2.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.5.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "jchucomponents-config.aar",
+          "url": "jchucomponents-config-android-3.0.0-beta08.aar",
+          "size": 18071,
+          "sha512": "11eb7a593e39568781a24229f5143e8dc0f205f2d4cb912b65d5b58a766d79c8f62dae5e77af0a158b93516770f62dcf114df98f0bdd405699a3fdd2de59d45d",
+          "sha256": "e69996889850f493866fde59bab0f096e5e32597cb4fae22415dfd59007256bb",
+          "sha1": "78136fd737162f0c55d8985198e4c0b06430263f",
+          "md5": "f0d211044c70c97b68c3d18ba9a2ec9b"
+        }
+      ]
+    },
+    {
+      "name": "androidRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "io.insert-koin",
+          "module": "koin-android",
+          "version": {
+            "requires": "4.2.2"
+          }
+        },
+        {
+          "group": "io.insert-koin",
+          "module": "koin-core",
+          "version": {
+            "requires": "4.2.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.5.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "jchucomponents-config.aar",
+          "url": "jchucomponents-config-android-3.0.0-beta08.aar",
+          "size": 18071,
+          "sha512": "11eb7a593e39568781a24229f5143e8dc0f205f2d4cb912b65d5b58a766d79c8f62dae5e77af0a158b93516770f62dcf114df98f0bdd405699a3fdd2de59d45d",
+          "sha256": "e69996889850f493866fde59bab0f096e5e32597cb4fae22415dfd59007256bb",
+          "sha1": "78136fd737162f0c55d8985198e4c0b06430263f",
+          "md5": "f0d211044c70c97b68c3d18ba9a2ec9b"
+        }
+      ]
+    },
+    {
+      "name": "androidSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "files": [
+        {
+          "name": "jchucomponents-config-android-3.0.0-beta08-sources.jar",
+          "url": "jchucomponents-config-android-3.0.0-beta08-sources.jar",
+          "size": 7411,
+          "sha512": "dff69233abae3069d744ef440c04d1ee38163d2f5fa7b0c5cd4a4a4cc9af9f9e9e6862ce9f8eee496ec5f8225ad0c7a0d5fc16b9e3c4ba332f946d92b6a2a51f",
+          "sha256": "de0e7458e0138815f907a8ecc68b6bea8ed8baf7213eb8536e7dab2e531bd05a",
+          "sha1": "7ee4dc5b75a24881abd0544bf8bac652dc264f0d",
+          "md5": "2119fd3b8957cecce307b8dc7049ccc3"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,214 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../jchucomponents-gallery/3.0.0-beta08/jchucomponents-gallery-3.0.0-beta08.module",
+    "group": "io.github.jeluchu",
+    "module": "jchucomponents-gallery",
+    "version": "3.0.0-beta08",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.8.2"
+    }
+  },
+  "variants": [
+    {
+      "name": "androidApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.compose.runtime",
+          "module": "runtime",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.ui",
+          "module": "ui",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "io.github.jeluchu",
+          "module": "jchucomponents-navigation3",
+          "version": {
+            "requires": "3.0.0-beta08"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.5.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "jchucomponents-gallery.aar",
+          "url": "jchucomponents-gallery-android-3.0.0-beta08.aar",
+          "size": 164378,
+          "sha512": "6f3d01d4b42cbd8ce4f43bec8742205ad2093dfbc4b90354034662e8c7266ad712c886fd5db8030566d8801e3fbb620fc30bcb2a55f01aa2f81df416c8b5ae5b",
+          "sha256": "4ee22882a04066fa3c703bceadb8c2c0ff9c5e487e1988d75078960e26523ed6",
+          "sha1": "f3a044af5d71ebc70f69280e4a4022500031b553",
+          "md5": "d6d0cf01681d52098478d4c561fce180"
+        }
+      ]
+    },
+    {
+      "name": "androidRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.compose.runtime",
+          "module": "runtime",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.ui",
+          "module": "ui",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "io.github.jeluchu",
+          "module": "jchucomponents-navigation3",
+          "version": {
+            "requires": "3.0.0-beta08"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.5.0"
+          }
+        },
+        {
+          "group": "androidx.core",
+          "module": "core-ktx",
+          "version": {
+            "requires": "1.19.1"
+          }
+        },
+        {
+          "group": "androidx.activity",
+          "module": "activity-compose",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "io.github.jeluchu",
+          "module": "jchucomponents-ui",
+          "version": {
+            "requires": "3.0.0-beta08"
+          }
+        },
+        {
+          "group": "io.github.jeluchu",
+          "module": "jchucomponents-media",
+          "version": {
+            "requires": "3.0.0-beta08"
+          }
+        },
+        {
+          "group": "io.github.jeluchu",
+          "module": "jchucomponents-network",
+          "version": {
+            "requires": "3.0.0-beta08"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.foundation",
+          "module": "foundation",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.material",
+          "module": "material-icons-extended",
+          "version": {
+            "requires": "1.7.3"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.components",
+          "module": "components-resources",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.material3",
+          "module": "material3",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "jchucomponents-gallery.aar",
+          "url": "jchucomponents-gallery-android-3.0.0-beta08.aar",
+          "size": 164378,
+          "sha512": "6f3d01d4b42cbd8ce4f43bec8742205ad2093dfbc4b90354034662e8c7266ad712c886fd5db8030566d8801e3fbb620fc30bcb2a55f01aa2f81df416c8b5ae5b",
+          "sha256": "4ee22882a04066fa3c703bceadb8c2c0ff9c5e487e1988d75078960e26523ed6",
+          "sha1": "f3a044af5d71ebc70f69280e4a4022500031b553",
+          "md5": "d6d0cf01681d52098478d4c561fce180"
+        }
+      ]
+    },
+    {
+      "name": "androidSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "files": [
+        {
+          "name": "jchucomponents-gallery-android-3.0.0-beta08-sources.jar",
+          "url": "jchucomponents-gallery-android-3.0.0-beta08-sources.jar",
+          "size": 22862,
+          "sha512": "d0e8ea27080e511ff849cf1032a3baba05092e3d1ca4cf1985be7d9c672d88ec143d7d20bb07195975187b06638b61ce384905eccaf922f21e5d2c85d0cf5b48",
+          "sha256": "58782c56284f70f671f4046a6ec440389ed98302735a0e06fc9ddda3ed84cc91",
+          "sha1": "ce646ce0de79b31432dc3a4acd758214b5e7af95",
+          "md5": "4343b656bb2e5040b4d924b239bab884"
+        }
+      ]
+    }
+  ]
+}

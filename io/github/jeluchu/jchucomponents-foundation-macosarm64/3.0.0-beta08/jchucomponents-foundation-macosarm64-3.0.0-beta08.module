@@ -1,0 +1,144 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../jchucomponents-foundation/3.0.0-beta08/jchucomponents-foundation-3.0.0-beta08.module",
+    "group": "io.github.jeluchu",
+    "module": "jchucomponents-foundation",
+    "version": "3.0.0-beta08",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.8.2"
+    }
+  },
+  "variants": [
+    {
+      "name": "macosArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "macos_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-datetime",
+          "version": {
+            "requires": "0.8.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-json",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.5.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "jchucomponents-foundation-macosArm64Main-3.0.0-beta08.klib",
+          "url": "jchucomponents-foundation-macosarm64-3.0.0-beta08.klib",
+          "size": 157594,
+          "sha512": "6ff4eced262e86722e8ad58d1bbdee63f05fbdf21366080f444908476756b739ea6cf9c8b4ae93a3e42daea6cf16cc6a6dd68920fc634e61258adc43266b5a2e",
+          "sha256": "e0fb433dd3a42b4f2d0abc24dc389408a585fc733430e5dae5e91c002ffa287b",
+          "sha1": "b6acef360f5b3ca27cbfbe8d6fb7179447428a4a",
+          "md5": "3530100f321bf701c8799e26c1da0c90"
+        }
+      ]
+    },
+    {
+      "name": "macosArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "macos_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "files": [
+        {
+          "name": "jchucomponents-foundation-macosarm64-3.0.0-beta08-sources.jar",
+          "url": "jchucomponents-foundation-macosarm64-3.0.0-beta08-sources.jar",
+          "size": 35552,
+          "sha512": "f5ab0481cf31547609206d81b2bc80f45998adf47bd05429d80d2f78352d6281d0df56d8980da66efed15a5b5713435a7bfb02ef27b1a918534cbd49104d0294",
+          "sha256": "95adf38ee7a16be596ef45ca1fbd9a28288789e3885bd26991fb9087a28c7592",
+          "sha1": "2851e0d4d1f4aa79731060445f6c682a28f6dbd3",
+          "md5": "9e9aad6adf8d30d5427a5233c7c500be"
+        }
+      ]
+    },
+    {
+      "name": "macosArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "macos_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-datetime",
+          "version": {
+            "requires": "0.8.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-json",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.5.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "jchucomponents-foundation-macosarm64-3.0.0-beta08-metadata.jar",
+          "url": "jchucomponents-foundation-macosarm64-3.0.0-beta08-metadata.jar",
+          "size": 8003,
+          "sha512": "477bcdc6b972c5d2a830004f982ac7fbd93d4386adb7a1550d180f8f316138c6a38bd62275c16e373cd924088f83540577897ab0faab25792007822428c975eb",
+          "sha256": "69f14554c5eb0b85fcd599d2696d4e616b246dc126cd7ae64b281130d8e339e3",
+          "sha1": "fff29958248dd408e3a819e02343c92c63caa08a",
+          "md5": "b197e974d41e3cbf7d7ac9148f517ab6"
+        }
+      ]
+    }
+  ]
+}

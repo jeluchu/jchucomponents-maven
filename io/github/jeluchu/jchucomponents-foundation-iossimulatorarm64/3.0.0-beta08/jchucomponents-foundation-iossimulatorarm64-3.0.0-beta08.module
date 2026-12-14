@@ -1,0 +1,144 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../jchucomponents-foundation/3.0.0-beta08/jchucomponents-foundation-3.0.0-beta08.module",
+    "group": "io.github.jeluchu",
+    "module": "jchucomponents-foundation",
+    "version": "3.0.0-beta08",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.8.2"
+    }
+  },
+  "variants": [
+    {
+      "name": "iosSimulatorArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-datetime",
+          "version": {
+            "requires": "0.8.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-json",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.5.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "jchucomponents-foundation-iosSimulatorArm64Main-3.0.0-beta08.klib",
+          "url": "jchucomponents-foundation-iossimulatorarm64-3.0.0-beta08.klib",
+          "size": 157648,
+          "sha512": "3cd93cbc8e87318d85433be4fe36441d160887dceed8058bf3a1f41abffd6cf7d6ecd756cbfb926b244cfe6fd47bb5d8e9cb392428906f5a4a000e63ec6bc78c",
+          "sha256": "0cad6cba754a2d43dda4fd28fcadd82fa1df8974e74c62d2ea6db7dbb1e9cecc",
+          "sha1": "3dad238b8a303591713139e1bdf2168e4334aaff",
+          "md5": "ba724fd28e18be0d9b042215aee9ee16"
+        }
+      ]
+    },
+    {
+      "name": "iosSimulatorArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "files": [
+        {
+          "name": "jchucomponents-foundation-iossimulatorarm64-3.0.0-beta08-sources.jar",
+          "url": "jchucomponents-foundation-iossimulatorarm64-3.0.0-beta08-sources.jar",
+          "size": 35552,
+          "sha512": "f5ab0481cf31547609206d81b2bc80f45998adf47bd05429d80d2f78352d6281d0df56d8980da66efed15a5b5713435a7bfb02ef27b1a918534cbd49104d0294",
+          "sha256": "95adf38ee7a16be596ef45ca1fbd9a28288789e3885bd26991fb9087a28c7592",
+          "sha1": "2851e0d4d1f4aa79731060445f6c682a28f6dbd3",
+          "md5": "9e9aad6adf8d30d5427a5233c7c500be"
+        }
+      ]
+    },
+    {
+      "name": "iosSimulatorArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-datetime",
+          "version": {
+            "requires": "0.8.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-json",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.5.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "jchucomponents-foundation-iossimulatorarm64-3.0.0-beta08-metadata.jar",
+          "url": "jchucomponents-foundation-iossimulatorarm64-3.0.0-beta08-metadata.jar",
+          "size": 8003,
+          "sha512": "477bcdc6b972c5d2a830004f982ac7fbd93d4386adb7a1550d180f8f316138c6a38bd62275c16e373cd924088f83540577897ab0faab25792007822428c975eb",
+          "sha256": "69f14554c5eb0b85fcd599d2696d4e616b246dc126cd7ae64b281130d8e339e3",
+          "sha1": "fff29958248dd408e3a819e02343c92c63caa08a",
+          "md5": "b197e974d41e3cbf7d7ac9148f517ab6"
+        }
+      ]
+    }
+  ]
+}

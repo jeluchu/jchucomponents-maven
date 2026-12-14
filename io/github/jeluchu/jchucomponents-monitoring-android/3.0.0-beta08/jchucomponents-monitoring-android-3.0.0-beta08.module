@@ -1,0 +1,130 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../jchucomponents-monitoring/3.0.0-beta08/jchucomponents-monitoring-3.0.0-beta08.module",
+    "group": "io.github.jeluchu",
+    "module": "jchucomponents-monitoring",
+    "version": "3.0.0-beta08",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.8.2"
+    }
+  },
+  "variants": [
+    {
+      "name": "androidApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "io.github.jeluchu",
+          "module": "jchucomponents-config",
+          "version": {
+            "requires": "3.0.0-beta08"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.5.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "jchucomponents-monitoring.aar",
+          "url": "jchucomponents-monitoring-android-3.0.0-beta08.aar",
+          "size": 37369,
+          "sha512": "d984aa3f4eef3ffbd59234bd91f4464d3e30e7cc8e3b97c6ab4733b04a06c59fa578e395b65dacd489178f797559f0450b5264229e5228baabf30b1a6b42612c",
+          "sha256": "7928ccb94ed3e2975d82fb4463dc1c6ba4b02da6e36a6192ab7b1b0bc0d7d6ca",
+          "sha1": "fa852737f2e6cb0f299344baf1db11984c3f0a3b",
+          "md5": "30f3b6e7726c8e038801079599b9b6d1"
+        }
+      ]
+    },
+    {
+      "name": "androidRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "io.github.jeluchu",
+          "module": "jchucomponents-config",
+          "version": {
+            "requires": "3.0.0-beta08"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.5.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "jchucomponents-monitoring.aar",
+          "url": "jchucomponents-monitoring-android-3.0.0-beta08.aar",
+          "size": 37369,
+          "sha512": "d984aa3f4eef3ffbd59234bd91f4464d3e30e7cc8e3b97c6ab4733b04a06c59fa578e395b65dacd489178f797559f0450b5264229e5228baabf30b1a6b42612c",
+          "sha256": "7928ccb94ed3e2975d82fb4463dc1c6ba4b02da6e36a6192ab7b1b0bc0d7d6ca",
+          "sha1": "fa852737f2e6cb0f299344baf1db11984c3f0a3b",
+          "md5": "30f3b6e7726c8e038801079599b9b6d1"
+        }
+      ]
+    },
+    {
+      "name": "androidSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "files": [
+        {
+          "name": "jchucomponents-monitoring-android-3.0.0-beta08-sources.jar",
+          "url": "jchucomponents-monitoring-android-3.0.0-beta08-sources.jar",
+          "size": 6853,
+          "sha512": "c565ea02258c29ade98a5bc7748ba49d54270b1d36a5e2565dd054733407cee5623ca7bdfb99c3ede4dc716bb6efa5d5658f5c1abcca1f7782935d5835f31db7",
+          "sha256": "218708e550d35f031155b5aa729c2c5570761d85ab59fe1fb8170c090b2ae252",
+          "sha1": "9b02360745bbbf5ed2202004330688666a614955",
+          "md5": "996b2c4562ec0d2abe9487188550277d"
+        }
+      ]
+    }
+  ]
+}
