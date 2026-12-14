@@ -1,0 +1,172 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../jchucomponents-navigation3/3.0.0-beta07/jchucomponents-navigation3-3.0.0-beta07.module",
+    "group": "io.github.jeluchu",
+    "module": "jchucomponents-navigation3",
+    "version": "3.0.0-beta07",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.8.2"
+    }
+  },
+  "variants": [
+    {
+      "name": "androidApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "androidx.navigation3",
+          "module": "navigation3-runtime",
+          "version": {
+            "requires": "1.2.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.androidx.navigation3",
+          "module": "navigation3-ui",
+          "version": {
+            "requires": "1.2.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.androidx.lifecycle",
+          "module": "lifecycle-viewmodel-navigation3",
+          "version": {
+            "requires": "2.11.0"
+          }
+        },
+        {
+          "group": "io.insert-koin",
+          "module": "koin-compose",
+          "version": {
+            "requires": "4.2.2"
+          }
+        },
+        {
+          "group": "io.insert-koin",
+          "module": "koin-compose-viewmodel",
+          "version": {
+            "requires": "4.2.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.5.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "jchucomponents-navigation3.aar",
+          "url": "jchucomponents-navigation3-android-3.0.0-beta07.aar",
+          "size": 24720,
+          "sha512": "40f1b827097924ab0fdb5642f2f0c918b2b6cd11459826e61227baf18a3da5319d04ae2aad104b929ce9af3136498f55e0400c4df2cbf784ba0182e35fb11dab",
+          "sha256": "9c32fc84c4b72cab289fdb1a8c97dd97f2008b98a3daca6622ba29b959f5872a",
+          "sha1": "7b8ea37dc816b07089bcb81b405c84f6a57e17f4",
+          "md5": "c881afe442da2a92dd9d284d20eeeb36"
+        }
+      ]
+    },
+    {
+      "name": "androidRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "androidx.navigation3",
+          "module": "navigation3-runtime",
+          "version": {
+            "requires": "1.2.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.androidx.navigation3",
+          "module": "navigation3-ui",
+          "version": {
+            "requires": "1.2.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.androidx.lifecycle",
+          "module": "lifecycle-viewmodel-navigation3",
+          "version": {
+            "requires": "2.11.0"
+          }
+        },
+        {
+          "group": "io.insert-koin",
+          "module": "koin-compose",
+          "version": {
+            "requires": "4.2.2"
+          }
+        },
+        {
+          "group": "io.insert-koin",
+          "module": "koin-compose-viewmodel",
+          "version": {
+            "requires": "4.2.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.5.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "jchucomponents-navigation3.aar",
+          "url": "jchucomponents-navigation3-android-3.0.0-beta07.aar",
+          "size": 24720,
+          "sha512": "40f1b827097924ab0fdb5642f2f0c918b2b6cd11459826e61227baf18a3da5319d04ae2aad104b929ce9af3136498f55e0400c4df2cbf784ba0182e35fb11dab",
+          "sha256": "9c32fc84c4b72cab289fdb1a8c97dd97f2008b98a3daca6622ba29b959f5872a",
+          "sha1": "7b8ea37dc816b07089bcb81b405c84f6a57e17f4",
+          "md5": "c881afe442da2a92dd9d284d20eeeb36"
+        }
+      ]
+    },
+    {
+      "name": "androidSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "files": [
+        {
+          "name": "jchucomponents-navigation3-android-3.0.0-beta07-sources.jar",
+          "url": "jchucomponents-navigation3-android-3.0.0-beta07-sources.jar",
+          "size": 4973,
+          "sha512": "56b7d1912b07a3d2ab665989939e2fb8861b1bc8bb97969a5b9ba1f713ec0546a5c51c39fe8f9aaa7d879123ebc872847f012b754811e27229887b2cec858f74",
+          "sha256": "dd1856eb990d9c77bb8ea89684d9662e7fce59846eeca781b0f6e7a7ff914ac2",
+          "sha1": "bb9cf86d3b9d2e473c34737d19278efbb9454153",
+          "md5": "d2b663be595499b1eba2db9a63933887"
+        }
+      ]
+    }
+  ]
+}

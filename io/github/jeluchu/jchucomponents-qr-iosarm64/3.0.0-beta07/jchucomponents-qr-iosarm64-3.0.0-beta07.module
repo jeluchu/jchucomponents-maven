@@ -1,0 +1,281 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../jchucomponents-qr/3.0.0-beta07/jchucomponents-qr-3.0.0-beta07.module",
+    "group": "io.github.jeluchu",
+    "module": "jchucomponents-qr",
+    "version": "3.0.0-beta07",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.8.2"
+    }
+  },
+  "variants": [
+    {
+      "name": "iosArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.compose.runtime",
+          "module": "runtime",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.ui",
+          "module": "ui",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.5.0"
+          }
+        },
+        {
+          "group": "io.github.jeluchu",
+          "module": "jchucomponents-ui",
+          "version": {
+            "requires": "3.0.0-beta07"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.foundation",
+          "module": "foundation",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.components",
+          "module": "components-resources",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.material3",
+          "module": "material3",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "jchucomponents-qr-iosArm64Main-3.0.0-beta07.klib",
+          "url": "jchucomponents-qr-iosarm64-3.0.0-beta07.klib",
+          "size": 413299,
+          "sha512": "9d7b47984e33b343ba752812b6a0521ca443d3c0c48c4b5055c9ed96be62f28267c7f1416f262edffb44e18a77c03145ea9e43e051fc5c95ec58479348134ed5",
+          "sha256": "9313c0461194161a5147a7696fb8f97a5978bb82646060243f7546b64b0016e2",
+          "sha1": "1c32e38c6a0b1c101262609e3e414fc05b7e10bd",
+          "md5": "a9ee22de20d61dbad145f8adbe2188eb"
+        }
+      ]
+    },
+    {
+      "name": "iosArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "files": [
+        {
+          "name": "jchucomponents-qr-iosarm64-3.0.0-beta07-sources.jar",
+          "url": "jchucomponents-qr-iosarm64-3.0.0-beta07-sources.jar",
+          "size": 100181,
+          "sha512": "e47e682698952279b38b5eadd36e635e283449280604edfe922faf49eede984d57c4606d9b1535cf51484a1420efafbdb45660bdea897492e1d58403ef073473",
+          "sha256": "820d70b5ccc5aa4c70c9a74f9d2f27f0f938e98ba4ccf0c45730435d925daa4e",
+          "sha1": "0e1f31ac82c19b00358e2a3f8ddbb1546b13f498",
+          "md5": "cc806333b48d7a299d48e8670d91e8b2"
+        }
+      ]
+    },
+    {
+      "name": "iosArm64ResourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.libraryelements": "kotlin-multiplatformresources",
+        "org.gradle.usage": "kotlin-multiplatformresources",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.compose.runtime",
+          "module": "runtime",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.ui",
+          "module": "ui",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.5.0"
+          }
+        },
+        {
+          "group": "io.github.jeluchu",
+          "module": "jchucomponents-ui",
+          "version": {
+            "requires": "3.0.0-beta07"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.foundation",
+          "module": "foundation",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.components",
+          "module": "components-resources",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.material3",
+          "module": "material3",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "jchucomponents-qr-3.0.0-beta07.kotlin_resources.zip",
+          "url": "jchucomponents-qr-iosarm64-3.0.0-beta07-kotlin_resources.kotlin_resources.zip",
+          "size": 3992,
+          "sha512": "e24b566a3c2cc3f21d195de12f8fc43ba9388c6d660b49d938aff38903b7bf5f9c4622678260b0170e1ed205311c290a70342fd909c1ffd2d39511a0fbeadf0e",
+          "sha256": "41add8389cb28fc78ad1c5eab7a3820b32d51119dd2168be7355e989c4137304",
+          "sha1": "e1c54c22f21be7725acfa55b46a4f6749914c88c",
+          "md5": "784ef03b33302c1bc3b52d005b1c2f33"
+        }
+      ]
+    },
+    {
+      "name": "iosArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.compose.runtime",
+          "module": "runtime",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.ui",
+          "module": "ui",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.5.0"
+          }
+        },
+        {
+          "group": "io.github.jeluchu",
+          "module": "jchucomponents-ui",
+          "version": {
+            "requires": "3.0.0-beta07"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.foundation",
+          "module": "foundation",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.components",
+          "module": "components-resources",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.material3",
+          "module": "material3",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "jchucomponents-qr-iosarm64-3.0.0-beta07-metadata.jar",
+          "url": "jchucomponents-qr-iosarm64-3.0.0-beta07-metadata.jar",
+          "size": 3228,
+          "sha512": "06fcbec979d8fd1dead211cc71a20366c17ff101841300637471ddf2b5b251cb8fe0094492e20f172bf4dfcd5f7423d0127e1dca07ef123b34b8b9d606f53820",
+          "sha256": "15cde15f6a3a26cf69eac5345b88209a11d92ff9a817f998cac253e4796a3b7f",
+          "sha1": "8198fa083dfcee94d9611368a4633be03c9b18fd",
+          "md5": "c8131be7964f7b4ce228240f1994eded"
+        }
+      ]
+    }
+  ]
+}

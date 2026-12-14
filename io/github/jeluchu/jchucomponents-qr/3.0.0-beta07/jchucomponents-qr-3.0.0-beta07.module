@@ -1,0 +1,354 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "io.github.jeluchu",
+    "module": "jchucomponents-qr",
+    "version": "3.0.0-beta07",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.8.2"
+    }
+  },
+  "variants": [
+    {
+      "name": "metadataApiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.platform.type": "common"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.compose.runtime",
+          "module": "runtime",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.ui",
+          "module": "ui",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.5.0"
+          }
+        },
+        {
+          "group": "io.github.jeluchu",
+          "module": "jchucomponents-ui",
+          "version": {
+            "requires": "3.0.0-beta07"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.foundation",
+          "module": "foundation",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.components",
+          "module": "components-resources",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.material3",
+          "module": "material3",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "jchucomponents-qr-metadata-3.0.0-beta07.jar",
+          "url": "jchucomponents-qr-3.0.0-beta07.jar",
+          "size": 49654,
+          "sha512": "826a48a5f4e1fb72afc4a8138427c401991a0bd1df56be2ea73305327abb1f2348da1782347c9738df2db69a79b1f5116e39c96a418dd92c4854b19758795814",
+          "sha256": "decb2121ab7b35b860acca9381bb57628a39ad90d2b3b23165170fda3c7bed98",
+          "sha1": "57632ebd29e5024f6d6071d1d673070989ba3105",
+          "md5": "121dc709cdb039ed153b80627aa37093"
+        }
+      ]
+    },
+    {
+      "name": "metadataSourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.platform.type": "common"
+      },
+      "files": [
+        {
+          "name": "jchucomponents-qr-kotlin-3.0.0-beta07-sources.jar",
+          "url": "jchucomponents-qr-3.0.0-beta07-sources.jar",
+          "size": 98768,
+          "sha512": "098abeb2aa55b610e0805d6991873dadc89c6898707b87b0702bbcfdcaa98e67754ad695af78fd79d1317ed392df56c35565511ca2c47226623645ffb31db94d",
+          "sha256": "8f1bfc59df38e004b6003ec8ba0055d4edfef7b6e0b12faca977e1dff5409a28",
+          "sha1": "81f14fd0c50bf64abe8b418e77050c2d569771f3",
+          "md5": "db280670c425fd65191abf524a0eb7dc"
+        }
+      ]
+    },
+    {
+      "name": "androidApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "available-at": {
+        "url": "../../jchucomponents-qr-android/3.0.0-beta07/jchucomponents-qr-android-3.0.0-beta07.module",
+        "group": "io.github.jeluchu",
+        "module": "jchucomponents-qr-android",
+        "version": "3.0.0-beta07"
+      }
+    },
+    {
+      "name": "androidRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "available-at": {
+        "url": "../../jchucomponents-qr-android/3.0.0-beta07/jchucomponents-qr-android-3.0.0-beta07.module",
+        "group": "io.github.jeluchu",
+        "module": "jchucomponents-qr-android",
+        "version": "3.0.0-beta07"
+      }
+    },
+    {
+      "name": "androidSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "available-at": {
+        "url": "../../jchucomponents-qr-android/3.0.0-beta07/jchucomponents-qr-android-3.0.0-beta07.module",
+        "group": "io.github.jeluchu",
+        "module": "jchucomponents-qr-android",
+        "version": "3.0.0-beta07"
+      }
+    },
+    {
+      "name": "iosArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../jchucomponents-qr-iosarm64/3.0.0-beta07/jchucomponents-qr-iosarm64-3.0.0-beta07.module",
+        "group": "io.github.jeluchu",
+        "module": "jchucomponents-qr-iosarm64",
+        "version": "3.0.0-beta07"
+      }
+    },
+    {
+      "name": "iosArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../jchucomponents-qr-iosarm64/3.0.0-beta07/jchucomponents-qr-iosarm64-3.0.0-beta07.module",
+        "group": "io.github.jeluchu",
+        "module": "jchucomponents-qr-iosarm64",
+        "version": "3.0.0-beta07"
+      }
+    },
+    {
+      "name": "iosArm64ResourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.libraryelements": "kotlin-multiplatformresources",
+        "org.gradle.usage": "kotlin-multiplatformresources",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../jchucomponents-qr-iosarm64/3.0.0-beta07/jchucomponents-qr-iosarm64-3.0.0-beta07.module",
+        "group": "io.github.jeluchu",
+        "module": "jchucomponents-qr-iosarm64",
+        "version": "3.0.0-beta07"
+      }
+    },
+    {
+      "name": "iosArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../jchucomponents-qr-iosarm64/3.0.0-beta07/jchucomponents-qr-iosarm64-3.0.0-beta07.module",
+        "group": "io.github.jeluchu",
+        "module": "jchucomponents-qr-iosarm64",
+        "version": "3.0.0-beta07"
+      }
+    },
+    {
+      "name": "iosSimulatorArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../jchucomponents-qr-iossimulatorarm64/3.0.0-beta07/jchucomponents-qr-iossimulatorarm64-3.0.0-beta07.module",
+        "group": "io.github.jeluchu",
+        "module": "jchucomponents-qr-iossimulatorarm64",
+        "version": "3.0.0-beta07"
+      }
+    },
+    {
+      "name": "iosSimulatorArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../jchucomponents-qr-iossimulatorarm64/3.0.0-beta07/jchucomponents-qr-iossimulatorarm64-3.0.0-beta07.module",
+        "group": "io.github.jeluchu",
+        "module": "jchucomponents-qr-iossimulatorarm64",
+        "version": "3.0.0-beta07"
+      }
+    },
+    {
+      "name": "iosSimulatorArm64ResourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.libraryelements": "kotlin-multiplatformresources",
+        "org.gradle.usage": "kotlin-multiplatformresources",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../jchucomponents-qr-iossimulatorarm64/3.0.0-beta07/jchucomponents-qr-iossimulatorarm64-3.0.0-beta07.module",
+        "group": "io.github.jeluchu",
+        "module": "jchucomponents-qr-iossimulatorarm64",
+        "version": "3.0.0-beta07"
+      }
+    },
+    {
+      "name": "iosSimulatorArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../jchucomponents-qr-iossimulatorarm64/3.0.0-beta07/jchucomponents-qr-iossimulatorarm64-3.0.0-beta07.module",
+        "group": "io.github.jeluchu",
+        "module": "jchucomponents-qr-iossimulatorarm64",
+        "version": "3.0.0-beta07"
+      }
+    },
+    {
+      "name": "jvmApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../jchucomponents-qr-jvm/3.0.0-beta07/jchucomponents-qr-jvm-3.0.0-beta07.module",
+        "group": "io.github.jeluchu",
+        "module": "jchucomponents-qr-jvm",
+        "version": "3.0.0-beta07"
+      }
+    },
+    {
+      "name": "jvmRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../jchucomponents-qr-jvm/3.0.0-beta07/jchucomponents-qr-jvm-3.0.0-beta07.module",
+        "group": "io.github.jeluchu",
+        "module": "jchucomponents-qr-jvm",
+        "version": "3.0.0-beta07"
+      }
+    },
+    {
+      "name": "jvmSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../jchucomponents-qr-jvm/3.0.0-beta07/jchucomponents-qr-jvm-3.0.0-beta07.module",
+        "group": "io.github.jeluchu",
+        "module": "jchucomponents-qr-jvm",
+        "version": "3.0.0-beta07"
+      }
+    }
+  ]
+}

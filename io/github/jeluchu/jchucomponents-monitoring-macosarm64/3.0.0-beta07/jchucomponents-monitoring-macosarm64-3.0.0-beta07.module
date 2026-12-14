@@ -1,0 +1,139 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../jchucomponents-monitoring/3.0.0-beta07/jchucomponents-monitoring-3.0.0-beta07.module",
+    "group": "io.github.jeluchu",
+    "module": "jchucomponents-monitoring",
+    "version": "3.0.0-beta07",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.8.2"
+    }
+  },
+  "variants": [
+    {
+      "name": "macosArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "macos_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "io.github.jeluchu",
+          "module": "jchucomponents-config",
+          "version": {
+            "requires": "3.0.0-beta07"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.5.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "jchucomponents-monitoring-macosArm64Main-3.0.0-beta07.klib",
+          "url": "jchucomponents-monitoring-macosarm64-3.0.0-beta07.klib",
+          "size": 41813,
+          "sha512": "36ce6fec9e4c7513864fb9a8e62c51ad037fbd10e54d4ef834ce6566de7642c9218f45d4c6a4f83dbca4633b82686e42a91b39bedb4347bea5161e9eb4a804a8",
+          "sha256": "bc1e6a9f6d3fe9dc863a950afbbe52978f86abb89a4bd73b7f0231e9ada7bce7",
+          "sha1": "f3652cc210279579f3a43115e5828132dbc0549b",
+          "md5": "4159c5c65c22a81b89b8bacdcb6bc603"
+        },
+        {
+          "name": "jchucomponents-monitoring-macosArm64Cinterop-jchuObjcMain-3.0.0-beta07.klib",
+          "url": "jchucomponents-monitoring-macosarm64-3.0.0-beta07-cinterop-jchuObjc.klib",
+          "size": 7284,
+          "sha512": "8fce7e1512019743e2a37b7f121afecf37e89f0210d5f3155c0790fc9431dad99487d186aa737914778513b5ef6c13fcb7a628664410c3ffe7ea601f57bd4fdd",
+          "sha256": "1ed49a5fa91bccace1500b91038af5130174683dbcd52774cb85114e2abdc145",
+          "sha1": "708c70fcfa888f816303d5b5a5501f5283996f19",
+          "md5": "49a7dc89039bfa16127eb0f098adaf21"
+        }
+      ]
+    },
+    {
+      "name": "macosArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "macos_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "files": [
+        {
+          "name": "jchucomponents-monitoring-macosarm64-3.0.0-beta07-sources.jar",
+          "url": "jchucomponents-monitoring-macosarm64-3.0.0-beta07-sources.jar",
+          "size": 7555,
+          "sha512": "816773ccd104536e8358a3e932c54b22fd860e213b94f41b7e38d4b9aaf0a9456195c0cd0dc23e9b700e2df2d76663457030d779e5cb6311126ad2dbe1ffea8d",
+          "sha256": "090ad42fe71939005018623c4b44148b96f2fdff522d3a66a01b4bf7b5871230",
+          "sha1": "cbbaf7ef034f3d6908e83fd3027c3b75edfe4a24",
+          "md5": "53eeb369bbdb7c211aaa582307e98350"
+        }
+      ]
+    },
+    {
+      "name": "macosArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "macos_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "io.github.jeluchu",
+          "module": "jchucomponents-config",
+          "version": {
+            "requires": "3.0.0-beta07"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.5.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "jchucomponents-monitoring-macosarm64-3.0.0-beta07-metadata.jar",
+          "url": "jchucomponents-monitoring-macosarm64-3.0.0-beta07-metadata.jar",
+          "size": 13149,
+          "sha512": "3720c16bb48e02c7c74e99b1367ebaf7310cc0c8b0b182e561e4c31c618a74ab30bc9b9ee1ed4cb4c2c7314f4f176a4ce34b9750aaa3caf8ffab607415de9ff5",
+          "sha256": "6a1e69b763cc4e6a5229d436b30e157750fc0053287ed941529bf2a2d3d8b7a0",
+          "sha1": "3a1672b79a06764208801a977ba36136d8241b7d",
+          "md5": "55f7ec29cd20f4b0b5b88915a958a229"
+        }
+      ]
+    }
+  ]
+}

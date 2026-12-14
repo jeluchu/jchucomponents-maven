@@ -1,0 +1,158 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../jchucomponents-room/3.0.0-beta07/jchucomponents-room-3.0.0-beta07.module",
+    "group": "io.github.jeluchu",
+    "module": "jchucomponents-room",
+    "version": "3.0.0-beta07",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.8.2"
+    }
+  },
+  "variants": [
+    {
+      "name": "iosArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "io.github.jeluchu",
+          "module": "jchucomponents-config",
+          "version": {
+            "requires": "3.0.0-beta07"
+          }
+        },
+        {
+          "group": "androidx.room3",
+          "module": "room3-runtime",
+          "version": {
+            "requires": "3.0.3"
+          }
+        },
+        {
+          "group": "androidx.sqlite",
+          "module": "sqlite-bundled",
+          "version": {
+            "requires": "2.7.1"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.5.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "jchucomponents-room-iosArm64Main-3.0.0-beta07.klib",
+          "url": "jchucomponents-room-iosarm64-3.0.0-beta07.klib",
+          "size": 25967,
+          "sha512": "7936081e8f844d837839eaf1928e335ad01d2200e35609696c68176657648633ed999dfcc81aced4c91b948f3ea82b8bc043d467ce691f0e5be6b26a6f7f2d4c",
+          "sha256": "08895591138209003173851f76b7d89e81a0550dd2f5cc82014c4e98d6055511",
+          "sha1": "c6200a00b21ff6897df20b008cc1740ec450d0d5",
+          "md5": "32be141ddf6361f1671ba0737c3811db"
+        }
+      ]
+    },
+    {
+      "name": "iosArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "files": [
+        {
+          "name": "jchucomponents-room-iosarm64-3.0.0-beta07-sources.jar",
+          "url": "jchucomponents-room-iosarm64-3.0.0-beta07-sources.jar",
+          "size": 5207,
+          "sha512": "2cd83679fbfe502492480f4af41b8cbc64991f1f27b849e9c1191ecffaf7deb0cba7f1ab2e5dde45d0702c11982693356c792815bb896cdec1be697a4cacb983",
+          "sha256": "65d8be2373e012feacd1e65420b972a8d1f5b7c5aa8cf74ff9d23636917848bb",
+          "sha1": "8489c550e51e7bc6b2d328087c71c5d6d991b595",
+          "md5": "c99c71f4d1701edf00c452c851af1cef"
+        }
+      ]
+    },
+    {
+      "name": "iosArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "io.github.jeluchu",
+          "module": "jchucomponents-config",
+          "version": {
+            "requires": "3.0.0-beta07"
+          }
+        },
+        {
+          "group": "androidx.room3",
+          "module": "room3-runtime",
+          "version": {
+            "requires": "3.0.3"
+          }
+        },
+        {
+          "group": "androidx.sqlite",
+          "module": "sqlite-bundled",
+          "version": {
+            "requires": "2.7.1"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.5.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "jchucomponents-room-iosarm64-3.0.0-beta07-metadata.jar",
+          "url": "jchucomponents-room-iosarm64-3.0.0-beta07-metadata.jar",
+          "size": 3411,
+          "sha512": "7b1afa852f1c055cfa5432c1609b10d9dd010bdd970ec59d6bd1c668a3f625922bf0293cdf36f51d9d914020b0df04d120b321d4575fd63dc513ec3455df1278",
+          "sha256": "eacc6e9bf8f2d405110a6c68328d3953408ca8701d128ec3f98cc769eb0161bc",
+          "sha1": "dbaab315dc122d19642e9a954a90d1e2da86ac9f",
+          "md5": "050b8aa63f292bc2ceb0c691bd86d678"
+        }
+      ]
+    }
+  ]
+}

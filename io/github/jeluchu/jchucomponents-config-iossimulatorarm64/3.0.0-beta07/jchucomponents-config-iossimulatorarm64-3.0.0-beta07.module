@@ -1,0 +1,116 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../jchucomponents-config/3.0.0-beta07/jchucomponents-config-3.0.0-beta07.module",
+    "group": "io.github.jeluchu",
+    "module": "jchucomponents-config",
+    "version": "3.0.0-beta07",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.8.2"
+    }
+  },
+  "variants": [
+    {
+      "name": "iosSimulatorArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "io.insert-koin",
+          "module": "koin-core",
+          "version": {
+            "requires": "4.2.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.5.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "jchucomponents-config-iosSimulatorArm64Main-3.0.0-beta07.klib",
+          "url": "jchucomponents-config-iossimulatorarm64-3.0.0-beta07.klib",
+          "size": 24651,
+          "sha512": "2689696a05226dee8772ab2173de0a5f152409ed0d2778a0c06297d0855a9e42bf1e32d304b25929359add1a7c14ebb72910c920cd6e82f59722427366431e78",
+          "sha256": "197fa17708c30f227e393b8f83ea5451972869ad6933a66084685db25dc7b78f",
+          "sha1": "0edd36c74230b26eab8771a7ad137bf95b05ebc9",
+          "md5": "3a7bb7368f88974d1c0a57ed1ae2f288"
+        }
+      ]
+    },
+    {
+      "name": "iosSimulatorArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "files": [
+        {
+          "name": "jchucomponents-config-iossimulatorarm64-3.0.0-beta07-sources.jar",
+          "url": "jchucomponents-config-iossimulatorarm64-3.0.0-beta07-sources.jar",
+          "size": 6717,
+          "sha512": "6fa38972b869af0905c20f0ae8f7648753e5e69c36f2dacef8b55b90dad13693507a8c620c3e0f68a2324c837f9ebb85b932c3f5a3fa197aec6832f359a6d308",
+          "sha256": "f2aa435f410bb80d87eab67c3ef330eba007f77f79a9cd9d40f9981bbebc513a",
+          "sha1": "f492df4714ab2d8fe598bf4376215d6517bc69c5",
+          "md5": "6c4468a1a1fcb0dae5d227d467b58c00"
+        }
+      ]
+    },
+    {
+      "name": "iosSimulatorArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "io.insert-koin",
+          "module": "koin-core",
+          "version": {
+            "requires": "4.2.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.5.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "jchucomponents-config-iossimulatorarm64-3.0.0-beta07-metadata.jar",
+          "url": "jchucomponents-config-iossimulatorarm64-3.0.0-beta07-metadata.jar",
+          "size": 3178,
+          "sha512": "92fe394a8ccbdf6f176137b281bf0b8a2a6692c42c2f2c8a23307a189e6c19bc521b063b27754a529a2c5d9e315264ec6bfa0cda8ca92a7bc21a78cc7e627728",
+          "sha256": "dc6b8db05225f85fbd48418052cecea4860d9d6de1abd085ed076dd4097eab79",
+          "sha1": "38557c80101093f787097a75358a3546476fbc02",
+          "md5": "51685ff1244ac80cf30e93aa1e9e12f4"
+        }
+      ]
+    }
+  ]
+}

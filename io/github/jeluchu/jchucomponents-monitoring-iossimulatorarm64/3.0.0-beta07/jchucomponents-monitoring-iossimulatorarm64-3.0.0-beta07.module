@@ -1,0 +1,139 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../jchucomponents-monitoring/3.0.0-beta07/jchucomponents-monitoring-3.0.0-beta07.module",
+    "group": "io.github.jeluchu",
+    "module": "jchucomponents-monitoring",
+    "version": "3.0.0-beta07",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.8.2"
+    }
+  },
+  "variants": [
+    {
+      "name": "iosSimulatorArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "io.github.jeluchu",
+          "module": "jchucomponents-config",
+          "version": {
+            "requires": "3.0.0-beta07"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.5.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "jchucomponents-monitoring-iosSimulatorArm64Main-3.0.0-beta07.klib",
+          "url": "jchucomponents-monitoring-iossimulatorarm64-3.0.0-beta07.klib",
+          "size": 41866,
+          "sha512": "731d4cd1fe426a70731c4c7fb3d0a782f9a5c360d577defec0316e5f72ea57f11d3d794e7d2b591ee6b2c5efb4a9e478c58fc5d2db4b602179156acd08c33a95",
+          "sha256": "f19d6e2cdbc80a19fda6d03a7f0301a3a9982c8b7e382988cc7bc153d1dbfdb1",
+          "sha1": "3a64159c9c9c1c86c4bcef980423d31ab94ce20d",
+          "md5": "db782ecb767127a0d1596f0959d6f288"
+        },
+        {
+          "name": "jchucomponents-monitoring-iosSimulatorArm64Cinterop-jchuObjcMain-3.0.0-beta07.klib",
+          "url": "jchucomponents-monitoring-iossimulatorarm64-3.0.0-beta07-cinterop-jchuObjc.klib",
+          "size": 7399,
+          "sha512": "87e194bc293ec33929e35877930ddfecb02eb0a4cfdddfcdb3ab6685e10f755fb5677f771c4169ffa40cce66b5d79dceab1ade43f5a4aa977e6d5596cf3cfeda",
+          "sha256": "f696ec028543f2a0d980c5ecd3442db8f5aca2c4a56561ff2ca6973a588161e8",
+          "sha1": "49698c71e0a72891649cc526cc6ef85da6bfa2c7",
+          "md5": "85d355806a347721e7377b49d40ff996"
+        }
+      ]
+    },
+    {
+      "name": "iosSimulatorArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "files": [
+        {
+          "name": "jchucomponents-monitoring-iossimulatorarm64-3.0.0-beta07-sources.jar",
+          "url": "jchucomponents-monitoring-iossimulatorarm64-3.0.0-beta07-sources.jar",
+          "size": 7555,
+          "sha512": "816773ccd104536e8358a3e932c54b22fd860e213b94f41b7e38d4b9aaf0a9456195c0cd0dc23e9b700e2df2d76663457030d779e5cb6311126ad2dbe1ffea8d",
+          "sha256": "090ad42fe71939005018623c4b44148b96f2fdff522d3a66a01b4bf7b5871230",
+          "sha1": "cbbaf7ef034f3d6908e83fd3027c3b75edfe4a24",
+          "md5": "53eeb369bbdb7c211aaa582307e98350"
+        }
+      ]
+    },
+    {
+      "name": "iosSimulatorArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "io.github.jeluchu",
+          "module": "jchucomponents-config",
+          "version": {
+            "requires": "3.0.0-beta07"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.5.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "jchucomponents-monitoring-iossimulatorarm64-3.0.0-beta07-metadata.jar",
+          "url": "jchucomponents-monitoring-iossimulatorarm64-3.0.0-beta07-metadata.jar",
+          "size": 13149,
+          "sha512": "3720c16bb48e02c7c74e99b1367ebaf7310cc0c8b0b182e561e4c31c618a74ab30bc9b9ee1ed4cb4c2c7314f4f176a4ce34b9750aaa3caf8ffab607415de9ff5",
+          "sha256": "6a1e69b763cc4e6a5229d436b30e157750fc0053287ed941529bf2a2d3d8b7a0",
+          "sha1": "3a1672b79a06764208801a977ba36136d8241b7d",
+          "md5": "55f7ec29cd20f4b0b5b88915a958a229"
+        }
+      ]
+    }
+  ]
+}
