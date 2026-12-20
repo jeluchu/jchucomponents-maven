@@ -1,0 +1,200 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../jchucomponents-network/3.0.0-beta10/jchucomponents-network-3.0.0-beta10.module",
+    "group": "io.github.jeluchu",
+    "module": "jchucomponents-network",
+    "version": "3.0.0-beta10",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.8.2"
+    }
+  },
+  "variants": [
+    {
+      "name": "iosArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "io.ktor",
+          "module": "ktor-client-darwin",
+          "version": {
+            "requires": "3.6.3"
+          }
+        },
+        {
+          "group": "io.github.jeluchu",
+          "module": "jchucomponents-config",
+          "version": {
+            "requires": "3.0.0-beta10"
+          }
+        },
+        {
+          "group": "io.ktor",
+          "module": "ktor-client-core",
+          "version": {
+            "requires": "3.6.3"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "io.ktor",
+          "module": "ktor-client-content-negotiation",
+          "version": {
+            "requires": "3.6.3"
+          }
+        },
+        {
+          "group": "io.ktor",
+          "module": "ktor-client-logging",
+          "version": {
+            "requires": "3.6.3"
+          }
+        },
+        {
+          "group": "io.ktor",
+          "module": "ktor-serialization-kotlinx-json",
+          "version": {
+            "requires": "3.6.3"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.5.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "jchucomponents-network-iosArm64Main-3.0.0-beta10.klib",
+          "url": "jchucomponents-network-iosarm64-3.0.0-beta10.klib",
+          "size": 98761,
+          "sha512": "b19968d7ec04375c06f38e159af367572071d2e92f20af2f22fd744c2cfde6b92249acecd669961f03e436d111836a9d842cbe3d1cee4c025afed9f03463067c",
+          "sha256": "34584f4dfd4eacd129fb3bbdee0552cbde9bc6d48e9bc9aa7f5b14f03dd0064f",
+          "sha1": "1e5563bfb82a54c0227d7eb3a0d97d71a20fe4dd",
+          "md5": "9c24d7c9869b46faabccb9af39ab3d70"
+        }
+      ]
+    },
+    {
+      "name": "iosArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "files": [
+        {
+          "name": "jchucomponents-network-iosarm64-3.0.0-beta10-sources.jar",
+          "url": "jchucomponents-network-iosarm64-3.0.0-beta10-sources.jar",
+          "size": 17263,
+          "sha512": "7d1b79f5b6411e3f67642782b166e37824a6cfdc7800658b6f8ea6bcb9c3d75aaf05be5499b6ea350f1e0d263ff03f4f4aafe6832159bd1588f9a4db36fae241",
+          "sha256": "b1e32c960d03c6a506169a4347fcef82cd2c0578abb864021b9b0cf7ac32c46c",
+          "sha1": "5c97b8787ce2ef98e4cf16a83880f3f9440c52de",
+          "md5": "714e0bf1e29210bde85ac4738ced83b8"
+        }
+      ]
+    },
+    {
+      "name": "iosArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "io.ktor",
+          "module": "ktor-client-darwin",
+          "version": {
+            "requires": "3.6.3"
+          }
+        },
+        {
+          "group": "io.github.jeluchu",
+          "module": "jchucomponents-config",
+          "version": {
+            "requires": "3.0.0-beta10"
+          }
+        },
+        {
+          "group": "io.ktor",
+          "module": "ktor-client-core",
+          "version": {
+            "requires": "3.6.3"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "io.ktor",
+          "module": "ktor-client-content-negotiation",
+          "version": {
+            "requires": "3.6.3"
+          }
+        },
+        {
+          "group": "io.ktor",
+          "module": "ktor-client-logging",
+          "version": {
+            "requires": "3.6.3"
+          }
+        },
+        {
+          "group": "io.ktor",
+          "module": "ktor-serialization-kotlinx-json",
+          "version": {
+            "requires": "3.6.3"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.5.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "jchucomponents-network-iosarm64-3.0.0-beta10-metadata.jar",
+          "url": "jchucomponents-network-iosarm64-3.0.0-beta10-metadata.jar",
+          "size": 3557,
+          "sha512": "13d44b8a28c2a60e4dcd41e3db2a3f895f1984a29ee476d4fb13cbc0b5e7f7671b0358ccc626eab8fa3f012784b17359a4af21d1d04ea754d511f06d14ff4549",
+          "sha256": "4fd08b46dde3ce4659c3e8c23c650dfa6ac2cf75e9379fb50fbb34aa5bf4faa0",
+          "sha1": "f2b42ef219952a5f8a284c5a3494050d766c906b",
+          "md5": "bc97223d66a561c91b19799eb8acdc6b"
+        }
+      ]
+    }
+  ]
+}

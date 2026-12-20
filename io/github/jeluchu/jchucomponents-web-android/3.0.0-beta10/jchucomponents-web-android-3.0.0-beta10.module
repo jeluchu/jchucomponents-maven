@@ -1,0 +1,200 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../jchucomponents-web/3.0.0-beta10/jchucomponents-web-3.0.0-beta10.module",
+    "group": "io.github.jeluchu",
+    "module": "jchucomponents-web",
+    "version": "3.0.0-beta10",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.8.2"
+    }
+  },
+  "variants": [
+    {
+      "name": "androidApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.compose.runtime",
+          "module": "runtime",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "io.github.jeluchu",
+          "module": "jchucomponents-ui",
+          "version": {
+            "requires": "3.0.0-beta10"
+          }
+        },
+        {
+          "group": "io.github.jeluchu",
+          "module": "jchucomponents-navigation3",
+          "version": {
+            "requires": "3.0.0-beta10"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.ui",
+          "module": "ui",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.5.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "jchucomponents-web.aar",
+          "url": "jchucomponents-web-android-3.0.0-beta10.aar",
+          "size": 78409,
+          "sha512": "2ebcc887c3f59412c0fc02643b64954b45bfa1850ec1788563ad12f3a4d5ea2fe775e7d72c168e8699fd9f0ca98f7425943b01d8e5d87745c1793d603d6af127",
+          "sha256": "9908ddf6ec9f554abe4a8d1817d0a1f42ae874a8a1660b49379722dab02f6227",
+          "sha1": "e8a4a6c6dd22d7bdaf9c0bf31c29dcc9ed89ac61",
+          "md5": "31b9ad827725451b0fbdf028f13ff308"
+        }
+      ]
+    },
+    {
+      "name": "androidRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.compose.runtime",
+          "module": "runtime",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "io.github.jeluchu",
+          "module": "jchucomponents-ui",
+          "version": {
+            "requires": "3.0.0-beta10"
+          }
+        },
+        {
+          "group": "io.github.jeluchu",
+          "module": "jchucomponents-navigation3",
+          "version": {
+            "requires": "3.0.0-beta10"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.ui",
+          "module": "ui",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.5.0"
+          }
+        },
+        {
+          "group": "androidx.core",
+          "module": "core-ktx",
+          "version": {
+            "requires": "1.20.0"
+          }
+        },
+        {
+          "group": "androidx.activity",
+          "module": "activity-compose",
+          "version": {
+            "requires": "1.13.1"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.foundation",
+          "module": "foundation",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.components",
+          "module": "components-resources",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.material3",
+          "module": "material3",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "jchucomponents-web.aar",
+          "url": "jchucomponents-web-android-3.0.0-beta10.aar",
+          "size": 78409,
+          "sha512": "2ebcc887c3f59412c0fc02643b64954b45bfa1850ec1788563ad12f3a4d5ea2fe775e7d72c168e8699fd9f0ca98f7425943b01d8e5d87745c1793d603d6af127",
+          "sha256": "9908ddf6ec9f554abe4a8d1817d0a1f42ae874a8a1660b49379722dab02f6227",
+          "sha1": "e8a4a6c6dd22d7bdaf9c0bf31c29dcc9ed89ac61",
+          "md5": "31b9ad827725451b0fbdf028f13ff308"
+        }
+      ]
+    },
+    {
+      "name": "androidSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "files": [
+        {
+          "name": "jchucomponents-web-android-3.0.0-beta10-sources.jar",
+          "url": "jchucomponents-web-android-3.0.0-beta10-sources.jar",
+          "size": 14404,
+          "sha512": "83fcf12612b923f724a046a225d7ebbc89b3e34e0ea4f42cf231f28d93035cb966ee124f09bdfffce1a44a60496d0708351829cf81ea0cbb9ce05291d7786f02",
+          "sha256": "1b0ba752736b12312c83fd21e99633d22d64ab317d59b8155e1a4e07dc63ddda",
+          "sha1": "ce445f7672de8d44723da40e3dabaa4af73326e2",
+          "md5": "3e241f719e4990008dd158c5f0512f1c"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,200 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../jchucomponents-network/3.0.0-beta10/jchucomponents-network-3.0.0-beta10.module",
+    "group": "io.github.jeluchu",
+    "module": "jchucomponents-network",
+    "version": "3.0.0-beta10",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.8.2"
+    }
+  },
+  "variants": [
+    {
+      "name": "jvmApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "io.ktor",
+          "module": "ktor-client-cio",
+          "version": {
+            "requires": "3.6.3"
+          }
+        },
+        {
+          "group": "io.github.jeluchu",
+          "module": "jchucomponents-config",
+          "version": {
+            "requires": "3.0.0-beta10"
+          }
+        },
+        {
+          "group": "io.ktor",
+          "module": "ktor-client-core",
+          "version": {
+            "requires": "3.6.3"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "io.ktor",
+          "module": "ktor-client-content-negotiation",
+          "version": {
+            "requires": "3.6.3"
+          }
+        },
+        {
+          "group": "io.ktor",
+          "module": "ktor-client-logging",
+          "version": {
+            "requires": "3.6.3"
+          }
+        },
+        {
+          "group": "io.ktor",
+          "module": "ktor-serialization-kotlinx-json",
+          "version": {
+            "requires": "3.6.3"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.5.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "jchucomponents-network-jvm-3.0.0-beta10.jar",
+          "url": "jchucomponents-network-jvm-3.0.0-beta10.jar",
+          "size": 125321,
+          "sha512": "ca4fdab577bd9c3fa61c65c3529138df624bdef3c035efb857434db5bb2d0d6c3ea052e1ac9b24bea13ba92e0892c5154fe879121fdff4e83ea70c2c344760fd",
+          "sha256": "1f4c5e04acb77a1cc9a099942bcbcf63ec27f62d54b3efa18d60e9ac04b5aa62",
+          "sha1": "847cdbc75c221f6cf9d58d9f4868b867142e9f57",
+          "md5": "3c33425c66c1dafbb6435b2bdfc52cbe"
+        }
+      ]
+    },
+    {
+      "name": "jvmRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "io.ktor",
+          "module": "ktor-client-cio",
+          "version": {
+            "requires": "3.6.3"
+          }
+        },
+        {
+          "group": "io.github.jeluchu",
+          "module": "jchucomponents-config",
+          "version": {
+            "requires": "3.0.0-beta10"
+          }
+        },
+        {
+          "group": "io.ktor",
+          "module": "ktor-client-core",
+          "version": {
+            "requires": "3.6.3"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "io.ktor",
+          "module": "ktor-client-content-negotiation",
+          "version": {
+            "requires": "3.6.3"
+          }
+        },
+        {
+          "group": "io.ktor",
+          "module": "ktor-client-logging",
+          "version": {
+            "requires": "3.6.3"
+          }
+        },
+        {
+          "group": "io.ktor",
+          "module": "ktor-serialization-kotlinx-json",
+          "version": {
+            "requires": "3.6.3"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.5.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "jchucomponents-network-jvm-3.0.0-beta10.jar",
+          "url": "jchucomponents-network-jvm-3.0.0-beta10.jar",
+          "size": 125321,
+          "sha512": "ca4fdab577bd9c3fa61c65c3529138df624bdef3c035efb857434db5bb2d0d6c3ea052e1ac9b24bea13ba92e0892c5154fe879121fdff4e83ea70c2c344760fd",
+          "sha256": "1f4c5e04acb77a1cc9a099942bcbcf63ec27f62d54b3efa18d60e9ac04b5aa62",
+          "sha1": "847cdbc75c221f6cf9d58d9f4868b867142e9f57",
+          "md5": "3c33425c66c1dafbb6435b2bdfc52cbe"
+        }
+      ]
+    },
+    {
+      "name": "jvmSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "files": [
+        {
+          "name": "jchucomponents-network-jvm-3.0.0-beta10-sources.jar",
+          "url": "jchucomponents-network-jvm-3.0.0-beta10-sources.jar",
+          "size": 16956,
+          "sha512": "e24aea6aa50f5dd5e4f0b2241bd2d6da9e6b909b0f8f7cd476c9f92d4b76045baae1badd0a8438fac8790e306e024db50b8e19736cd0494d0dfa9bd24383555a",
+          "sha256": "89346eff71fe847e490028ac1bebe2278cf1afc2916d5860c1ce95de376895f3",
+          "sha1": "faa5ed1c93f91125abe9cbebfe2ae0fedead3d5f",
+          "md5": "fc668d988d299357a1b4493a76c55588"
+        }
+      ]
+    }
+  ]
+}
