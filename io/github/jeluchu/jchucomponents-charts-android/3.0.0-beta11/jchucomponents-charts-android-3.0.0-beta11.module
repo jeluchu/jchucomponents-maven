@@ -1,0 +1,144 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../jchucomponents-charts/3.0.0-beta11/jchucomponents-charts-3.0.0-beta11.module",
+    "group": "io.github.jeluchu",
+    "module": "jchucomponents-charts",
+    "version": "3.0.0-beta11",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.8.2"
+    }
+  },
+  "variants": [
+    {
+      "name": "androidApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.compose.runtime",
+          "module": "runtime",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.ui",
+          "module": "ui",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.5.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "jchucomponents-charts.aar",
+          "url": "jchucomponents-charts-android-3.0.0-beta11.aar",
+          "size": 136068,
+          "sha512": "0d781905cbab35776449566f61210cde50531065e75865d898e6b044f232ec9109217e088162fc1051f68567e1d4ae184bc7b6e8304958b6d2d1490684cda367",
+          "sha256": "01ef404a8516c2c863d91b1d3a35824836361ea718e9d5167a360823e76061d4",
+          "sha1": "72085ae51ebdeef8fdc0e0255d1102f254a9179b",
+          "md5": "135af3e7eb0a8521f7df8d0a83bf568d"
+        }
+      ]
+    },
+    {
+      "name": "androidRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.compose.runtime",
+          "module": "runtime",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.ui",
+          "module": "ui",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.5.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.foundation",
+          "module": "foundation",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "jchucomponents-charts.aar",
+          "url": "jchucomponents-charts-android-3.0.0-beta11.aar",
+          "size": 136068,
+          "sha512": "0d781905cbab35776449566f61210cde50531065e75865d898e6b044f232ec9109217e088162fc1051f68567e1d4ae184bc7b6e8304958b6d2d1490684cda367",
+          "sha256": "01ef404a8516c2c863d91b1d3a35824836361ea718e9d5167a360823e76061d4",
+          "sha1": "72085ae51ebdeef8fdc0e0255d1102f254a9179b",
+          "md5": "135af3e7eb0a8521f7df8d0a83bf568d"
+        }
+      ]
+    },
+    {
+      "name": "androidSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "files": [
+        {
+          "name": "jchucomponents-charts-android-3.0.0-beta11-sources.jar",
+          "url": "jchucomponents-charts-android-3.0.0-beta11-sources.jar",
+          "size": 18741,
+          "sha512": "dd3e32d7345bf610a35c922b375df901952daade884578064278b59be9d813ed0957209f3a3c9c5a7dc60a103ef39579f001b88b9887ac598d18e037bc37aa49",
+          "sha256": "bc302573a954376b0cdd1c41d9ad3a113512ff30555cc3e26f991a6865c87579",
+          "sha1": "0faf22eec10bbb59d1722ba928f3781077e9dd55",
+          "md5": "01801f5892abeace9e5e4f1b59c2a05b"
+        }
+      ]
+    }
+  ]
+}

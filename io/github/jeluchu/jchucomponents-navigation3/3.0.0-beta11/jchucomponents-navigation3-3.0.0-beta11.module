@@ -1,0 +1,304 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "io.github.jeluchu",
+    "module": "jchucomponents-navigation3",
+    "version": "3.0.0-beta11",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.8.2"
+    }
+  },
+  "variants": [
+    {
+      "name": "metadataApiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.platform.type": "common"
+      },
+      "dependencies": [
+        {
+          "group": "androidx.navigation3",
+          "module": "navigation3-runtime",
+          "version": {
+            "requires": "1.2.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.androidx.navigation3",
+          "module": "navigation3-ui",
+          "version": {
+            "requires": "1.2.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.androidx.lifecycle",
+          "module": "lifecycle-viewmodel-navigation3",
+          "version": {
+            "requires": "2.11.0"
+          }
+        },
+        {
+          "group": "io.insert-koin",
+          "module": "koin-compose",
+          "version": {
+            "requires": "4.2.2"
+          }
+        },
+        {
+          "group": "io.insert-koin",
+          "module": "koin-compose-viewmodel",
+          "version": {
+            "requires": "4.2.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.5.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "jchucomponents-navigation3-metadata-3.0.0-beta11.jar",
+          "url": "jchucomponents-navigation3-3.0.0-beta11.jar",
+          "size": 8100,
+          "sha512": "4395f71f09601c9e74f0d68e8fc59c4ea102f7b9de0a3d213a65fcf111dc105246503da197c5a2e71479a0373de450caba82ea85e8f82ae530623b39813c8056",
+          "sha256": "411aca39d80bc29cd40d15da15848e1c09dcc0321394a4fa95f69d1d212facd1",
+          "sha1": "52f128058b78a5dbf07cc486aace003264f9d753",
+          "md5": "7319c75657fb33ba3470fcd67c3ec1bf"
+        }
+      ]
+    },
+    {
+      "name": "metadataSourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.platform.type": "common"
+      },
+      "files": [
+        {
+          "name": "jchucomponents-navigation3-kotlin-3.0.0-beta11-sources.jar",
+          "url": "jchucomponents-navigation3-3.0.0-beta11-sources.jar",
+          "size": 5714,
+          "sha512": "2158af21ecf17583e8bf1372153195bc9fefe1bf92b7256ee998854f79a5d8bd97012d8b58e898b7a7fbcbc80e4c6313e4dc7eb34a84b5e6f393678e1d2f9a51",
+          "sha256": "b9cc3a0e599635ce293c736698bf5e785377db658baa46261bdd7b0ae8a5e264",
+          "sha1": "670582743036e53419479354f83480307d185077",
+          "md5": "fb95c7450bed6e66785bfbece60ecbad"
+        }
+      ]
+    },
+    {
+      "name": "androidApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "available-at": {
+        "url": "../../jchucomponents-navigation3-android/3.0.0-beta11/jchucomponents-navigation3-android-3.0.0-beta11.module",
+        "group": "io.github.jeluchu",
+        "module": "jchucomponents-navigation3-android",
+        "version": "3.0.0-beta11"
+      }
+    },
+    {
+      "name": "androidRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "available-at": {
+        "url": "../../jchucomponents-navigation3-android/3.0.0-beta11/jchucomponents-navigation3-android-3.0.0-beta11.module",
+        "group": "io.github.jeluchu",
+        "module": "jchucomponents-navigation3-android",
+        "version": "3.0.0-beta11"
+      }
+    },
+    {
+      "name": "androidSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "available-at": {
+        "url": "../../jchucomponents-navigation3-android/3.0.0-beta11/jchucomponents-navigation3-android-3.0.0-beta11.module",
+        "group": "io.github.jeluchu",
+        "module": "jchucomponents-navigation3-android",
+        "version": "3.0.0-beta11"
+      }
+    },
+    {
+      "name": "iosArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../jchucomponents-navigation3-iosarm64/3.0.0-beta11/jchucomponents-navigation3-iosarm64-3.0.0-beta11.module",
+        "group": "io.github.jeluchu",
+        "module": "jchucomponents-navigation3-iosarm64",
+        "version": "3.0.0-beta11"
+      }
+    },
+    {
+      "name": "iosArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../jchucomponents-navigation3-iosarm64/3.0.0-beta11/jchucomponents-navigation3-iosarm64-3.0.0-beta11.module",
+        "group": "io.github.jeluchu",
+        "module": "jchucomponents-navigation3-iosarm64",
+        "version": "3.0.0-beta11"
+      }
+    },
+    {
+      "name": "iosArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../jchucomponents-navigation3-iosarm64/3.0.0-beta11/jchucomponents-navigation3-iosarm64-3.0.0-beta11.module",
+        "group": "io.github.jeluchu",
+        "module": "jchucomponents-navigation3-iosarm64",
+        "version": "3.0.0-beta11"
+      }
+    },
+    {
+      "name": "iosSimulatorArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../jchucomponents-navigation3-iossimulatorarm64/3.0.0-beta11/jchucomponents-navigation3-iossimulatorarm64-3.0.0-beta11.module",
+        "group": "io.github.jeluchu",
+        "module": "jchucomponents-navigation3-iossimulatorarm64",
+        "version": "3.0.0-beta11"
+      }
+    },
+    {
+      "name": "iosSimulatorArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../jchucomponents-navigation3-iossimulatorarm64/3.0.0-beta11/jchucomponents-navigation3-iossimulatorarm64-3.0.0-beta11.module",
+        "group": "io.github.jeluchu",
+        "module": "jchucomponents-navigation3-iossimulatorarm64",
+        "version": "3.0.0-beta11"
+      }
+    },
+    {
+      "name": "iosSimulatorArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../jchucomponents-navigation3-iossimulatorarm64/3.0.0-beta11/jchucomponents-navigation3-iossimulatorarm64-3.0.0-beta11.module",
+        "group": "io.github.jeluchu",
+        "module": "jchucomponents-navigation3-iossimulatorarm64",
+        "version": "3.0.0-beta11"
+      }
+    },
+    {
+      "name": "jvmApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../jchucomponents-navigation3-jvm/3.0.0-beta11/jchucomponents-navigation3-jvm-3.0.0-beta11.module",
+        "group": "io.github.jeluchu",
+        "module": "jchucomponents-navigation3-jvm",
+        "version": "3.0.0-beta11"
+      }
+    },
+    {
+      "name": "jvmRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../jchucomponents-navigation3-jvm/3.0.0-beta11/jchucomponents-navigation3-jvm-3.0.0-beta11.module",
+        "group": "io.github.jeluchu",
+        "module": "jchucomponents-navigation3-jvm",
+        "version": "3.0.0-beta11"
+      }
+    },
+    {
+      "name": "jvmSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../jchucomponents-navigation3-jvm/3.0.0-beta11/jchucomponents-navigation3-jvm-3.0.0-beta11.module",
+        "group": "io.github.jeluchu",
+        "module": "jchucomponents-navigation3-jvm",
+        "version": "3.0.0-beta11"
+      }
+    }
+  ]
+}

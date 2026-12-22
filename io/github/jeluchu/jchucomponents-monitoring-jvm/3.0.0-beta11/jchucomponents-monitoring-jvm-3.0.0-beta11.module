@@ -1,0 +1,130 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../jchucomponents-monitoring/3.0.0-beta11/jchucomponents-monitoring-3.0.0-beta11.module",
+    "group": "io.github.jeluchu",
+    "module": "jchucomponents-monitoring",
+    "version": "3.0.0-beta11",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.8.2"
+    }
+  },
+  "variants": [
+    {
+      "name": "jvmApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "io.github.jeluchu",
+          "module": "jchucomponents-config",
+          "version": {
+            "requires": "3.0.0-beta11"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.5.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "jchucomponents-monitoring-jvm-3.0.0-beta11.jar",
+          "url": "jchucomponents-monitoring-jvm-3.0.0-beta11.jar",
+          "size": 35451,
+          "sha512": "9421becb7d1c295a382f5ebbb582ac68d131993e40a40f227ee635552ac58b0aa6b4a5b239d12cd4677c61848039920e241752e0e6bbd684d18fbb338fcb7520",
+          "sha256": "af3f960d034b628f6664acc933aa1bfbfaf89dee448ccebd5c5412b2cadcb7d5",
+          "sha1": "8bddeee077e6f2b2e89983a7379ceec3b08888a8",
+          "md5": "7e61bed9826d36442a7f1c5f1a679ce2"
+        }
+      ]
+    },
+    {
+      "name": "jvmRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "io.github.jeluchu",
+          "module": "jchucomponents-config",
+          "version": {
+            "requires": "3.0.0-beta11"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.5.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "jchucomponents-monitoring-jvm-3.0.0-beta11.jar",
+          "url": "jchucomponents-monitoring-jvm-3.0.0-beta11.jar",
+          "size": 35451,
+          "sha512": "9421becb7d1c295a382f5ebbb582ac68d131993e40a40f227ee635552ac58b0aa6b4a5b239d12cd4677c61848039920e241752e0e6bbd684d18fbb338fcb7520",
+          "sha256": "af3f960d034b628f6664acc933aa1bfbfaf89dee448ccebd5c5412b2cadcb7d5",
+          "sha1": "8bddeee077e6f2b2e89983a7379ceec3b08888a8",
+          "md5": "7e61bed9826d36442a7f1c5f1a679ce2"
+        }
+      ]
+    },
+    {
+      "name": "jvmSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "files": [
+        {
+          "name": "jchucomponents-monitoring-jvm-3.0.0-beta11-sources.jar",
+          "url": "jchucomponents-monitoring-jvm-3.0.0-beta11-sources.jar",
+          "size": 6023,
+          "sha512": "b08f086ba0858e5a9fce771221e8c06993fdaa324c9bb07f5ba561f4009a82e4834782e686f2ecb718615e384d645b5c7e554b469918cb778f78fe19025e0f24",
+          "sha256": "674375ed77e978db2b250f1a63bdde0e6b8227ab73410442cf4a18cecbebe6c0",
+          "sha1": "7f28278556ff4aeb347bea029fd0b98a42d7eae9",
+          "md5": "4ee1ea52d890c01216f36e427f48a33b"
+        }
+      ]
+    }
+  ]
+}

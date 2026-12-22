@@ -1,0 +1,204 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../jchucomponents-charts/3.0.0-beta11/jchucomponents-charts-3.0.0-beta11.module",
+    "group": "io.github.jeluchu",
+    "module": "jchucomponents-charts",
+    "version": "3.0.0-beta11",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.8.2"
+    }
+  },
+  "variants": [
+    {
+      "name": "wasmJsApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.platform.type": "wasm",
+        "org.jetbrains.kotlin.wasm.target": "js"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.compose.runtime",
+          "module": "runtime",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.ui",
+          "module": "ui",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.5.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "jchucomponents-charts-wasm-js-3.0.0-beta11.klib",
+          "url": "jchucomponents-charts-wasm-js-3.0.0-beta11.klib",
+          "size": 128617,
+          "sha512": "37626ce853f59e49a0f8cc958405ffdf228a67039da8f31878af89c257e8ab8a785143e4f4bb1ed03f74a86258fa05b70edb4ac6db82923aa779a58c7a75ab56",
+          "sha256": "b680cc63d0ebba53de7c1afcca064cc794be4039132bd4ac7e4a7fc4a7a9a81a",
+          "sha1": "f55537c4e092e175d0bbe19235228949f41772b2",
+          "md5": "1d786937c8c2e149e0fb9e130ea3315b"
+        }
+      ]
+    },
+    {
+      "name": "wasmJsRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.platform.type": "wasm",
+        "org.jetbrains.kotlin.wasm.target": "js"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.compose.runtime",
+          "module": "runtime",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.ui",
+          "module": "ui",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.5.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.foundation",
+          "module": "foundation",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "jchucomponents-charts-wasm-js-3.0.0-beta11.klib",
+          "url": "jchucomponents-charts-wasm-js-3.0.0-beta11.klib",
+          "size": 128617,
+          "sha512": "37626ce853f59e49a0f8cc958405ffdf228a67039da8f31878af89c257e8ab8a785143e4f4bb1ed03f74a86258fa05b70edb4ac6db82923aa779a58c7a75ab56",
+          "sha256": "b680cc63d0ebba53de7c1afcca064cc794be4039132bd4ac7e4a7fc4a7a9a81a",
+          "sha1": "f55537c4e092e175d0bbe19235228949f41772b2",
+          "md5": "1d786937c8c2e149e0fb9e130ea3315b"
+        }
+      ]
+    },
+    {
+      "name": "wasmJsSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.platform.type": "wasm",
+        "org.jetbrains.kotlin.wasm.target": "js"
+      },
+      "files": [
+        {
+          "name": "jchucomponents-charts-wasm-js-3.0.0-beta11-sources.jar",
+          "url": "jchucomponents-charts-wasm-js-3.0.0-beta11-sources.jar",
+          "size": 18741,
+          "sha512": "dd3e32d7345bf610a35c922b375df901952daade884578064278b59be9d813ed0957209f3a3c9c5a7dc60a103ef39579f001b88b9887ac598d18e037bc37aa49",
+          "sha256": "bc302573a954376b0cdd1c41d9ad3a113512ff30555cc3e26f991a6865c87579",
+          "sha1": "0faf22eec10bbb59d1722ba928f3781077e9dd55",
+          "md5": "01801f5892abeace9e5e4f1b59c2a05b"
+        }
+      ]
+    },
+    {
+      "name": "wasmJsResourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.libraryelements": "kotlin-multiplatformresourcesjs",
+        "org.gradle.usage": "kotlin-multiplatformresourcesjs",
+        "org.jetbrains.kotlin.platform.type": "wasm",
+        "org.jetbrains.kotlin.wasm.target": "js"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.compose.runtime",
+          "module": "runtime",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.ui",
+          "module": "ui",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.5.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.foundation",
+          "module": "foundation",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "jchucomponents-charts-3.0.0-beta11.kotlin_resources.zip",
+          "url": "jchucomponents-charts-wasm-js-3.0.0-beta11-kotlin_resources.kotlin_resources.zip",
+          "size": 366,
+          "sha512": "679af868579e696c93274692bfa1d7736abdbba9d7306b26794196c5167f1c1851fd8ee327c6e4efb150f28c406658afe0618b1b9787406852c83930ffab2b40",
+          "sha256": "01719e35732d6b6a17f73405e841be6c031b48d8a64429bb0a894dac69db6e43",
+          "sha1": "82f2526d5a3a89daae14d61e230547ed26be2773",
+          "md5": "ae953fe96f63fed0cd0a34429d9c76b4"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../jchucomponents-pay/3.0.0-beta11/jchucomponents-pay-3.0.0-beta11.module",
+    "group": "io.github.jeluchu",
+    "module": "jchucomponents-pay",
+    "version": "3.0.0-beta11",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.8.2"
+    }
+  },
+  "variants": [
+    {
+      "name": "androidApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "io.github.jeluchu",
+          "module": "jchucomponents-config",
+          "version": {
+            "requires": "3.0.0-beta11"
+          }
+        },
+        {
+          "group": "com.revenuecat.purchases",
+          "module": "purchases-kmp-core",
+          "version": {
+            "requires": "4.5.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.5.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "jchucomponents-pay.aar",
+          "url": "jchucomponents-pay-android-3.0.0-beta11.aar",
+          "size": 77035,
+          "sha512": "64f0cf4c11240b2c832ab69b5f8d98910ae5453accbc39365d1e85209d4eb337ce76eae8b78a1b84458d71f8992a3ac63826b45c82e0d833d457939b4a5638c2",
+          "sha256": "a51c1aab520503abcb555046d01ba9f2a1d9a02532c1cf2efdf842dce15cc851",
+          "sha1": "b5e030c954c4878230fe6f7aed1282be4579a86d",
+          "md5": "f18c53a2a5ea3d9d896bf491efbab5be"
+        }
+      ]
+    },
+    {
+      "name": "androidRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "io.github.jeluchu",
+          "module": "jchucomponents-config",
+          "version": {
+            "requires": "3.0.0-beta11"
+          }
+        },
+        {
+          "group": "com.revenuecat.purchases",
+          "module": "purchases-kmp-core",
+          "version": {
+            "requires": "4.5.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.5.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-datetime",
+          "version": {
+            "requires": "0.9.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "jchucomponents-pay.aar",
+          "url": "jchucomponents-pay-android-3.0.0-beta11.aar",
+          "size": 77035,
+          "sha512": "64f0cf4c11240b2c832ab69b5f8d98910ae5453accbc39365d1e85209d4eb337ce76eae8b78a1b84458d71f8992a3ac63826b45c82e0d833d457939b4a5638c2",
+          "sha256": "a51c1aab520503abcb555046d01ba9f2a1d9a02532c1cf2efdf842dce15cc851",
+          "sha1": "b5e030c954c4878230fe6f7aed1282be4579a86d",
+          "md5": "f18c53a2a5ea3d9d896bf491efbab5be"
+        }
+      ]
+    },
+    {
+      "name": "androidSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "files": [
+        {
+          "name": "jchucomponents-pay-android-3.0.0-beta11-sources.jar",
+          "url": "jchucomponents-pay-android-3.0.0-beta11-sources.jar",
+          "size": 12984,
+          "sha512": "b2c1d055c2e870f6d169cf00d79116eae647a309c848122188b20caf6acff151bc322c465b4e8016827a57ae206e62c64a5a674fb24e7cce0a0c6daa4c93f8e1",
+          "sha256": "87aea18a96ed815809256ba9dc1b2d2c0cf3effe29d49b9c86d2e8dcc5aceac7",
+          "sha1": "306ec7493ef60388c652168548a34ab861fdd47c",
+          "md5": "a59489b366255c7ec70399dfc763ab18"
+        }
+      ]
+    }
+  ]
+}
